@@ -6,6 +6,13 @@
 This Discord bot helps manage work sessions and task tracking in a shared channel. It allows starting/stopping work sessions, reminds users to take breaks, and provides simple task management commands via Discord messages.
 
 
+
+### Overview video
+
+Here is an explanatory video to help you understand the bot:
+
+https://drive.google.com/file/d/1VyIs0Fh4fZt9A3UJse96aLpNXrr5QWjG/view?usp=sharing
+
 ## Installation & Setup
 
 ### 1. Clone the repository:
@@ -175,10 +182,6 @@ end_time - session.start_time
 
 * Tasks are stored in `data.json`.
 * Safe file operations use `with open(...)` to prevent leaks.
-
-
-Here is an explanatory video to help you understand the bot:
-https://drive.google.com/file/d/1VyIs0Fh4fZt9A3UJse96aLpNXrr5QWjG/view?usp=sharing
 
 
 ## Devlog
